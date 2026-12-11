@@ -1,5 +1,5 @@
-# Condrus Studio
+# Moved
 
-Portfolio of Arseni Atrokhov — Roblox Developer & Game Prototyper. Live: https://condrusarsen.github.io/condrus/
+This was an earlier version of my portfolio. The current site is **[Arseni OS — condrusarsen.github.io/ai-game-lab](https://condrusarsen.github.io/ai-game-lab/)**; old links redirect there.
 
-*Hire one person. Get a studio.*
+Arseni Atrokhov · AI Game Developer & Prototyper · [GitHub profile](https://github.com/CondrusArsen)
